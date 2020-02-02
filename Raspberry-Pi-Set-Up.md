@@ -15,7 +15,7 @@ Three sensors are needed for this project
 
 1. A simple button input. 
 2. An LM393 sound sensor for Raspberry Pi. 
-3. 
+3. A GL5529 photodiode for Raspberry Pi. 
 
 # Build
 
